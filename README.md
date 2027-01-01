@@ -6,6 +6,7 @@
 
 <p>
   <a href="https://github.com/saatthhwwiikk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=saatthhwwiikk&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=saatthhwwiikk&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@saatthhwwiikk" height="32"></picture></a>
+  <img src="https://img.shields.io/badge/PRIVATE_REPOS_CONTRIBUTED_TO-9-38bdf8?style=for-the-badge&amp;labelColor=0b1e38" alt="Private repos contributed to: 9" height="32">
 </p>
 
 <p>
